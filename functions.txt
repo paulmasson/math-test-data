@@ -44,6 +44,7 @@ hyp2f1              hypergeometric2F1
 kleinj              kleinJ
 lambertw            lambertW
 laguerre            laguerre
+legendre            legendreP
 legenp              legendreP
 legenq              legendreQ
 li                  logIntegral
